@@ -1,0 +1,7 @@
+{{ define "main" }}
+<h1>{{ .Page.Title }}</h1>
+{{ .Page.Content }}
+<ul>
+{{ range .Pages }}<li><a href="{{ .URL }}">{{ .Title }}</a></li>{{ end }}
+</ul>
+{{ end }}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frontgen Studio</title>
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<header class="bar">
+  <strong>Frontgen Studio</strong>
+  <p id="status" role="status"></p>
+  <button id="build" type="button">Build</button>
+</header>
+<div class="layout">
+  <aside>
+    <div class="row">
+      <button id="new" type="button">New</button>
+      <button id="rename" type="button">Rename</button>
+      <button id="delete" type="button">Delete</button>
+    </div>
+    <ul id="tree"></ul>
+  </aside>
+  <section class="editor-pane">
+    <form id="meta">
+      <label>Title <input name="title" autocomplete="off"></label>
+      <label>Description <input name="description" autocomplete="off"></label>
+      <label>Date <input name="date" placeholder="YYYY-MM-DD" autocomplete="off"></label>
+      <label class="check"><input name="draft" type="checkbox"> Draft</label>
+      <label>Tags <input name="tags" placeholder="comma separated" autocomplete="off"></label>
+      <label>Slug <input name="slug" autocomplete="off"></label>
+      <label>Layout <input name="layout" autocomplete="off"></label>
+      <label>Cover <input name="cover" autocomplete="off"></label>
+      <label>Weight <input name="weight" inputmode="numeric" autocomplete="off"></label>
+      <button id="apply" type="button">Apply metadata</button>
+    </form>
+    <div class="toolbar">
+      <button type="button" data-before="**" data-after="**">Bold</button>
+      <button type="button" data-before="*" data-after="*">Italic</button>
+      <button type="button" data-before="[" data-after="](url)">Link</button>
+      <button type="button" data-before="## " data-after="">Heading</button>
+      <button type="button" data-before="&#10;```&#10;" data-after="&#10;```&#10;">Code</button>
+      <label class="upload">Image <input id="image" type="file" accept="image/*,.svg"></label>
+      <button id="save" type="button">Save</button>
+      <button id="preview" type="button">Preview</button>
+    </div>
+    <div id="editor"></div>
+  </section>
+  <section class="preview-pane">
+    <iframe id="frame" title="Preview"></iframe>
+  </section>
+</div>
+<script src="editor.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+site:
+  title: Site
+  description: A frontgen site.
+  language: en
+directories:
+  content: content
+  layouts: layouts
+  static: static
+  output: public
+server:
+  host: 127.0.0.1
+  port: 8080
+studio:
+  host: 127.0.0.1
+  port: 8081
+menu:
+  - name: Hello
+    url: /
